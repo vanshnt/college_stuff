@@ -14,7 +14,7 @@ class stack:
         newnode = Node(data)
         newnode.next = self.top
         self.top = newnode
-        print("Pushed element: ", self.top.data)
+        # print("Pushed element: ", self.top.data)
     
     def display(self):
         if self.isempty():
@@ -37,13 +37,25 @@ class stack:
         if self.isempty():
             print("Empty Stack")
         print("Topmost element: ", self.top.data)
+    
+    def reverse(self):
+        temp = self.top
+        while temp:
+            newnode = temp.data
+            st1.push(newnode)
+            temp = temp.next
             
 s = stack()
+st1= stack()
 s.push(10)
 s.push(20)
 s.push(30)
-s.display()
-s.pop()
+# s.display()
+# s.pop()
 
+# s.display()
+# s.peek()
+
+s.reverse()
 s.display()
-s.peek()
+st1.display()
